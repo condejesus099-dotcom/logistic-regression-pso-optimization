@@ -36,7 +36,7 @@ Analyze and compare the optimization behavior, parameter convergence, and genera
 | Approach | Environment | Train MSE | Test MSE | Behavior |
 | :--- | :--- | :---: | :---: | :--- |
 | **Particle Swarm Optimization (PSO)** | Python / Google Colab | **0.0931** | 0.1545 | Fast error minimization; slight overfitting without regularization ($\beta_2$ reached the `15.0` upper bound) |
-| **Logistic Regression (Baseline)** | Orange Data Mining | — | **0.1286** | Stronger out-of-sample generalization due to built-in regularization |
+| **Logistic Regression (Baseline)** | Orange Data Mining | **0.102312** | **0.1286** | Stronger out-of-sample generalization due to built-in regularization |
 
 * **Generalization vs. Fit:** While PSO achieved a low training MSE (`0.0931`), the absence of a regularization penalty allowed parameter drift toward search boundaries, resulting in a slightly higher test MSE (`0.1545`) compared to Orange Data Mining (`0.1286`).
 * **Domain Interpretability:** Both optimization methods converged on consistent physiological relationships: **longer sleep duration decreases** the probability of a sleep disorder, whereas **higher age increases** risk.
